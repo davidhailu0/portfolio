@@ -237,7 +237,7 @@ export function CommandPalette({ onToggle }: CommandPaletteProps = {}) {
 
   const runItem = (item: PaletteItem) => {
     item.run();
-    if (item.closeOnRun !== false) onOpenChange(false);
+    if (item.closeOnRun !== false) setOpen(false);
   };
 
   const onInputKeyDown = (event: ReactKeyboardEvent<HTMLInputElement>) => {
