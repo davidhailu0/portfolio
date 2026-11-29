@@ -1,0 +1,27 @@
+---
+title: Reinforcement-Learning Trading Agent
+summary: An online-learning agent with ATR-normalised risk and a promotion gate that decides when a model is allowed to trade.
+order: 2
+---
+
+## The constraint
+
+A trading model that only looks good in a backtest is a liability. This project started from the deployment problem: how do you let a model keep learning without letting an unproven snapshot touch an account?
+
+The answer was a **promotion gate**. Every model snapshot is evaluated on recent data. A candidate only replaces the live snapshot when it clears a rolling performance threshold. Until then, it stays in evaluation.
+
+## Architecture
+
+The agent runs as a shared network trunk with three output heads, one each for **EURUSD**, **GBPUSD** and **XAUUSD**. Sharing the trunk gives the model a common representation of market structure while letting each instrument keep its own output behaviour.
+
+Risk is part of the action space, not an afterthought. Take-profit and stop-loss distances are continuous, **ATR-normalised** outputs, and position sizing is capped between 0.25% and 1.5% of equity per trade. That makes the risk envelope explicit and testable.
+
+The environment is a custom **Gymnasium** environment around an MT5 demo account. **Stable-Baselines3** supplies the learning loop; **MLflow** records experiments and model versions.
+
+## Signal and storage
+
+Recent news sentiment from **FinBERT** is an input feature, computed outside the trading loop and cached in **Redis**. Trade history, snapshots and evaluations live in **PostgreSQL**. Online updates are checkpointed so a restart cannot silently reset learning.
+
+## Honest outcome
+
+This is a research system running on a demo account, not a claim of profitability. What it demonstrates is the engineering around the model: reproducible environments, versioned experiments, explicit risk, and a deployment gate that can say no.

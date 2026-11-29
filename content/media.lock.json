@@ -1,0 +1,68 @@
+{
+  "hero-loop": {
+    "hash": "b1ad499539228729",
+    "generatedAt": "2026-11-29T09:53:25.548Z",
+    "provider": "mock",
+    "outputs": {
+      "hero-poster.webp": 39668,
+      "hero-poster.avif": 24986,
+      "hero-loop.mp4": 245048,
+      "hero-loop-mobile.mp4": 155267,
+      "hero-loop.webm": 183498,
+      "hero-scrub.mp4": 2641612
+    }
+  },
+  "atmosphere-contact": {
+    "hash": "6e903c809cd465ec",
+    "generatedAt": "2026-11-29T09:53:28.693Z",
+    "provider": "mock",
+    "outputs": {
+      "atmosphere-contact-poster.webp": 76812,
+      "atmosphere-contact-poster.avif": 49273
+    }
+  },
+  "project-telegram": {
+    "hash": "3f1a423a0e41f186",
+    "generatedAt": "2026-11-29T09:53:32.141Z",
+    "provider": "mock",
+    "outputs": {
+      "project-telegram-poster.webp": 18130,
+      "project-telegram-poster.avif": 12455,
+      "project-telegram.mp4": 62707,
+      "project-telegram.webm": 35854
+    }
+  },
+  "project-trading": {
+    "hash": "1d358f1feeb4bbdc",
+    "generatedAt": "2026-11-29T09:53:35.334Z",
+    "provider": "mock",
+    "outputs": {
+      "project-trading-poster.webp": 12676,
+      "project-trading-poster.avif": 7255,
+      "project-trading.mp4": 48480,
+      "project-trading.webm": 53517
+    }
+  },
+  "project-helpdesk": {
+    "hash": "a8b66d9e97ca90a8",
+    "generatedAt": "2026-11-29T09:53:38.057Z",
+    "provider": "mock",
+    "outputs": {
+      "project-helpdesk-poster.webp": 13140,
+      "project-helpdesk-poster.avif": 7724,
+      "project-helpdesk.mp4": 39393,
+      "project-helpdesk.webm": 27363
+    }
+  },
+  "project-rovodev": {
+    "hash": "3ae362d96a281c9c",
+    "generatedAt": "2026-11-29T09:53:41.825Z",
+    "provider": "mock",
+    "outputs": {
+      "project-rovodev-poster.webp": 44466,
+      "project-rovodev-poster.avif": 25322,
+      "project-rovodev.mp4": 104559,
+      "project-rovodev.webm": 111204
+    }
+  }
+}

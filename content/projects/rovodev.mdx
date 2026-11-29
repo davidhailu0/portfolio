@@ -1,0 +1,27 @@
+---
+title: RovoDev
+summary: A sandboxed Gymnasium environment and CLI for measuring whether a coding agent can actually operate a shell.
+order: 4
+---
+
+## Why build an environment
+
+Coding-agent benchmarks often reward lucky guesses. To improve an agent, you need a task with a clear objective, a reproducible starting state, and a safe place to fail. RovoDev is that place: a **Gymnasium** environment where an agent operates a shell inside an isolated workspace.
+
+## The task
+
+The agent starts in a sandbox and must find a hidden verification token. Every shell command costs `-1.0`; finding the token returns `+100`. The cost creates pressure to inspect intelligently instead of spraying commands.
+
+Commands run in a subprocess with a timeout. The observation includes stdout, stderr and the exit code, so the agent can recover from its own mistakes.
+
+## The agent
+
+The reference agent runs against **Ollama**, which keeps the loop local and cheap to iterate on. It exposes a `run_shell` tool and parses tool calls from the model response. Smaller models often emit a command in a markdown code block instead of calling the tool, so a fallback extracts and executes that command rather than failing the episode.
+
+## The CLI
+
+The project ships with an interactive CLI: slash commands, saved model selection, and automatic shell detection for Unix and Windows. It is the part that makes the environment usable for a human, not just a benchmark harness.
+
+## What it demonstrates
+
+Docker-based isolation, a measurable reward, tool-calling with a fallback path, and a developer interface around a research loop. The next iteration would add multi-step repository tasks and stronger filesystem isolation.

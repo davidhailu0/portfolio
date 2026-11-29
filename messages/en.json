@@ -1,0 +1,146 @@
+{
+  "Metadata": {
+    "title": "Dawit Hailu — Full-Stack Software Engineer",
+    "description": "Full-stack engineer in Addis Ababa building production AI agents, payment systems and workflow automation.",
+    "ogAlt": "Dawit Hailu, full-stack software engineer based in Addis Ababa"
+  },
+  "Common": {
+    "resume": "Résumé",
+    "caseStudy": "Read case study",
+    "viewProject": "View project",
+    "back": "Back to work",
+    "menu": "Open menu",
+    "close": "Close menu"
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "skills": "Skills",
+    "experience": "Experience",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "command": "Open command palette"
+  },
+  "Hero": {
+    "eyebrow": "Full-stack engineer · Addis Ababa",
+    "scroll": "Scroll to explore",
+    "ctaWork": "Selected work",
+    "ctaContact": "Let's talk",
+    "statsLabel": "At a glance"
+  },
+  "Story": {
+    "eyebrow": "How I build",
+    "title": "The boring parts are the product.",
+    "lead": "AI demos are easy. Systems that survive real traffic, bad networks and human approval steps are not. I work from the data model outward.",
+    "beat1Label": "01 / Data",
+    "beat1Title": "Schema before screen.",
+    "beat1Body": "Payments, job postings and knowledge bases all start as a data model. Get transactions, indexes and state transitions right and the rest of the product gets simpler.",
+    "beat2Label": "02 / Throughput",
+    "beat2Title": "Move the slow parts off the request.",
+    "beat2Body": "Celery queues and Redis caching keep APIs responsive while scraping, document indexing and model calls happen in the background.",
+    "beat3Label": "03 / Trust",
+    "beat3Title": "Keep a human in the loop.",
+    "beat3Body": "Agents get autonomy where it is safe. Anything that applies, pays or publishes waits for an explicit approval, with a visible audit trail.",
+    "scrubLabel": "Scroll to scrub"
+  },
+  "Work": {
+    "eyebrow": "Selected work",
+    "title": "Systems, not screenshots.",
+    "description": "Four builds across agents, trading, retrieval and sandboxed environments. Each one shipped with an approval gate, a data model and a way to measure it.",
+    "note": "Project visuals are AI-assisted placeholders until final product screenshots are supplied."
+  },
+  "About": {
+    "eyebrow": "About",
+    "title": "Engineered in production.",
+    "terminalTitle": "dawit@portfolio: ~",
+    "command": "whoami",
+    "location": "Location",
+    "status": "Status",
+    "languages": "Languages",
+    "focus": "What I focus on",
+    "summaryLabel": "Summary"
+  },
+  "Skills": {
+    "eyebrow": "Capabilities",
+    "title": "The stack behind the systems.",
+    "description": "Grouped by the problem being solved, not by logo count. The common thread: typed interfaces, observable queues and deployments that can be repeated.",
+    "tabsLabel": "Skill groups"
+  },
+  "Experience": {
+    "eyebrow": "Experience",
+    "title": "A record of shipping.",
+    "description": "Four years across banking, restaurant operations, agency products and AI tooling — usually owning the path from database to deployment.",
+    "present": "Present"
+  },
+  "Education": {
+    "eyebrow": "Education & certifications",
+    "title": "Fundamentals first.",
+    "languages": "Languages",
+    "certifications": "Certifications"
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Let's build something that runs in production.",
+    "description": "Tell me what you are automating, what is breaking, or what you want to ship. I read everything and reply from Addis Ababa.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@company.com",
+    "message": "Message",
+    "messagePlaceholder": "What are you building?",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Message sent. I'll get back to you shortly.",
+    "error": "Something went wrong. Please email me directly.",
+    "notConfigured": "The form is not connected yet. Please email me directly at",
+    "direct": "Or email",
+    "honeypot": "Leave this field empty",
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address",
+    "shortMessage": "A little more detail, please (at least 20 characters)",
+    "rateLimited": "Too many messages from this connection. Please try again a little later.",
+    "formStatus": "Replies within two business days",
+    "privacy": "Your details are only used to reply. No newsletter, no tracking."
+  },
+  "Footer": {
+    "note": "Designed and built in Addis Ababa.",
+    "aiNote": "Visuals are AI-assisted placeholders and are labelled as such.",
+    "rights": "All rights reserved.",
+    "available": "Available for select work",
+    "builtWith": "Built with Next.js, Three.js and too much coffee."
+  },
+  "Command": {
+    "title": "Command palette",
+    "description": "Jump to a section, project or setting.",
+    "placeholder": "Type a command or search…",
+    "empty": "No results.",
+    "navigation": "Navigate",
+    "projects": "Projects",
+    "settings": "Settings",
+    "theme": "Toggle theme",
+    "language": "Switch language",
+    "resume": "Download résumé",
+    "email": "Copy email address",
+    "copied": "Email copied",
+    "hint": "↑↓ to navigate · ↵ to select · esc to close"
+  },
+  "NotFound": {
+    "code": "404 / SIGNAL LOST",
+    "title": "This route never shipped.",
+    "description": "The page you are looking for moved, was renamed, or only existed in a demo. The work is still here.",
+    "home": "Return home"
+  },
+  "Project": {
+    "overview": "Overview",
+    "role": "Role",
+    "year": "Year",
+    "stack": "Stack",
+    "problem": "The problem",
+    "outcome": "The outcome",
+    "next": "Next project",
+    "previous": "Previous project",
+    "visualNote": "AI-assisted visual placeholder. Final product screenshots are pending.",
+    "linksSoon": "Case study only — repository and demo links are private."
+  }
+}

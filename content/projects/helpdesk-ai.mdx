@@ -1,0 +1,27 @@
+---
+title: HelpDesk AI
+summary: A provider-agnostic RAG help desk that answers from your documents or refuses to answer at all.
+order: 3
+---
+
+## The problem with a generic chatbot
+
+Support teams already have the answers. They are buried in policy PDFs, onboarding docs and old tickets. A general-purpose chatbot is the wrong tool because it will fill gaps with confident invention, and a wrong policy answer costs more time than a slow one.
+
+HelpDesk AI is built around a narrower promise: **answer from retrieved context, or say that the context is missing.**
+
+## How retrieval works
+
+Documents are uploaded through an admin panel, chunked, embedded, and stored in a vector index. The default embedding model is **Gemini text-embedding-004**. A question is embedded with the same model, and cosine similarity returns the top three to five snippets.
+
+Those snippets are inserted into the prompt with an explicit instruction to answer only from them. Responses stream back into the chat UI so the user sees progress instead of a spinner.
+
+The admin panel can re-index a knowledge base and run retrieval-quality checks against known questions. If retrieval misses, changing the prompt will not fix it.
+
+## Provider independence
+
+The generation layer is a small adapter, not a direct SDK call. **Gemini**, **OpenAI**, **OpenRouter**, **Groq**, **DeepSeek** and **Ollama** can be selected through environment variables. This matters for cost, for latency, and for keeping a local option when data cannot leave the building.
+
+## Stack
+
+Next.js and TypeScript on the front end, Tailwind for the interface, and a small server layer that owns document ingestion, embeddings and streaming. The chat surface is deliberately quiet: sources first, answer second.

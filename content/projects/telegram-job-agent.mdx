@@ -1,0 +1,27 @@
+---
+title: Telegram Job-Application Agent
+summary: A monitored pipeline that turns scattered Telegram postings into one human-approved application queue.
+order: 1
+---
+
+## Why it exists
+
+Job hunting in Addis Ababa happens across dozens of Telegram channels. Each post links to a different platform — LinkedIn, Afriwork, GeezJobs — and each platform wants the same profile information again. Doing it by hand is slow, and the failure mode is worse than slow: it is easy to submit the wrong role to the wrong employer.
+
+## The shape of the system
+
+The agent watches a list of channels through **Telethon** and **Pyrogram**, then normalises each posting into a common record: source channel, company, role, location, application URL, and the platform that owns the application form.
+
+From there, the posting is routed to a platform-specific handler. Nothing is submitted immediately. Instead, the bot sends the posting to a private Telegram chat with a short summary and an approve or skip action.
+
+Only an approved posting proceeds. For Afriwork, the application is performed with a **Telethon user-session client** rather than a bot account, because bots cannot initiate messages to other bots. That constraint determined the architecture more than any library choice did.
+
+## Decisions that mattered
+
+- **Approval before action.** The agent can read and prepare freely, but every write to an external platform is gated by a human tap. This keeps a bad scrape from becoming a bad application.
+- **One record, many platforms.** The normalised posting shape makes it possible to add a platform without rewriting the channel monitor.
+- **Small, boring state.** Each posting, decision and submission attempt is stored with its timestamp. Debugging an automation without an audit trail is guesswork.
+
+## What I would do next
+
+The obvious next step is a proper web review queue and a per-platform dry-run mode that fills a form without submitting it, so new handlers can be tested safely against live markup.
